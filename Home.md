@@ -24,7 +24,7 @@ The TSAL itself must:
 *   Be green in colour and continuously illuminated if and only if the TS is deactivated.
 *   Be powered from an independent power supply
 *   Always be powered when the LVS is switched on and remain powered for at least 15 minutes after the LVS is switched off. It is permissible for the team to deactivate the TSAL when the LVS is switched off and the TS is confirmed to be deactivated. The driver must not be able to deactivate the TSAL
-*   Comply with all requirements of T11.1 but must not be deactivated by opening the LVMS (see T11.1.3).
+*   Comply with all requirements but must not be deactivated by opening the LVMS.
 
 The TS is active when ANY of the following conditions are true:
 *  An accumulator isolation relay is closed.
