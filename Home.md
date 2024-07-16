@@ -20,9 +20,9 @@ Similarly, the green light must illuminate when the container hasn’t exceeded 
 ### **Step 2: Reference**
 
 The TSAL itself must:
- *  Be red in colour and flash continuously with a frequency between 2Hz and 5Hz if and only if the TS is active, see EV4.10.2.
+ *  Be red in colour and flash continuously with a frequency between 2Hz and 5Hz if and only if the TS is active.
 *   Be green in colour and continuously illuminated if and only if the TS is deactivated.
-*   Be powered from an independent power supply which complies with T11.7.
+*   Be powered from an independent power supply
 *   Always be powered when the LVS is switched on and remain powered for at least 15 minutes after the LVS is switched off. It is permissible for the team to deactivate the TSAL when the LVS is switched off and the TS is confirmed to be deactivated. The driver must not be able to deactivate the TSAL
 *   Comply with all requirements of T11.1 but must not be deactivated by opening the LVMS (see T11.1.3).
 
