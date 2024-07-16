@@ -28,11 +28,11 @@ The TSAL itself must:
 
 The TS is active when ANY of the following conditions are true:
 *  An accumulator isolation relay is closed.
-*  The pre-charge relay, see EV5.7.2, is closed.
+*  The pre-charge relay is closed.
 *  The voltage outside the accumulator container(s) exceeds 60VDC or 25VAC Root Mean Square (RMS).
 * The TS is deactivated when ALL of the following conditions are true:
 *  All accumulator isolation relays are opened.
-*  The pre-charge relay, see EV5.7.2, is opened.
+*  The pre-charge relay is opened.
 *  The voltage outside the accumulator container(s) does not exceed 60VDC or 25VAC RMS.
 
 
